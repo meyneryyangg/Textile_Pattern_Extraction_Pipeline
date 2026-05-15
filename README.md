@@ -1,0 +1,2 @@
+# Textile_Pattern_Extraction_Pipeline
+古代纺织品纹样智能提取算法的设计与实现
